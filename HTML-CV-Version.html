@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Vargas Ramírez - Software Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .sidebar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        .header .title {
+            font-size: 1.2em;
+            color: #64b5f6;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+            font-weight: 600;
+            color: #1e3c72;
+        }
+
+        .sidebar .section-title {
+            color: white;
+            border-bottom-color: rgba(255,255,255,0.3);
+        }
+
+        .contact-item {
+		display: flex;
+		margin-bottom: 10px;
+		}
+
+		.contact-label {
+		font-weight: bold;
+		width: 80px; /* ancho fijo para alinear */
+		}
+		
+		.contact-value {
+		flex: 1;
+		}
+
+        .skills-list, .cert-list {
+            list-style: none;
+        }
+
+        .skills-list li, .cert-list li {
+			content: "•";
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .skills-list li:before {
+			content: "•";
+            position: absolute;
+            left: 0;
+            color: #64b5f6;
+            font-size: 1.2em;
+        }
+
+        .cert-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #64b5f6;
+            font-weight: bold;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+        }
+
+        .experience-item h3, .education-item h3 {
+            color: #1e3c72;
+            font-size: 1.2em;
+            margin-bottom: 5px;
+        }
+
+        .job-meta {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .job-description {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .job-description li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .job-description li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #1e3c72;
+            font-weight: bold;
+        }
+
+        .profile-text {
+            text-align: justify;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .skill-category {
+            margin-bottom: 15px;
+        }
+
+        .skill-category strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #64b5f6;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="header">
+                <h1>Fernando<br>Vargas</h1>
+                <div class="title">Software Engineer</div>
+            </div>
+
+           <div class="section">
+    <h2 class="section-title">CONTACT</h2>
+    
+    <div class="contact-item">
+        <div class="contact-label">Phone:</div>
+        <div class="contact-value">+506 8589 8301</div>
+    </div>
+
+    <div class="contact-item">
+        <div class="contact-label">Email:</div>
+        <div class="contact-value"> fervargasramirez1@gmail.com</div>
+    </div>
+
+    <div class="contact-item">
+        <div class="contact-label">Location:</div>
+        <div class="contact-value">Barrio Santiago, San Rafael, Heredia, Costa Rica</div>
+    </div>
+
+     <div class="contact-item">
+        <div class="contact-label">GitHub:</div>
+        <div class="contact-value">https://github.com/FerCoding21</div>
+    </div>
+
+            <div class="section">
+                <h2 class="section-title">SKILLS</h2>
+                
+                <div class="skill-category">
+                    <strong>Languages:</strong>
+                    <ul class="skills-list">
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>.NET</li>
+                        <li>SQL</li>
+						<li>JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <strong>Technologies:</strong>
+                    <ul class="skills-list">
+                        <li>Spring Boot</li>
+						<li>Thymeleaf</li>
+						<li>React+Vite</li>
+                        <li>Linux/Unix</li>
+                        <li>Networking (CCNA)</li>
+                        <li>CRM Tools</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <strong>Methodologies:</strong>
+                    <ul class="skills-list">
+                        <li>Scrum/Agile</li>
+						<li>Software Design</li>
+                        <li>Problem Solving</li>
+                        <li>Technical Troubleshooting</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">LANGUAGES</h2>
+                <ul class="skills-list">
+                    <li>Spanish (Native)</li>
+                    <li>English (B2+)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">CERTIFICATIONS</h2>
+                <ul class="cert-list">
+                    <li>CCNA v7</li>
+                    <li>Ethical Hacking</li>
+                    <li>NDG Linux Unhatched</li>
+                    <li>Linux Essentials</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="section">
+                <h2 class="section-title">PROFESSIONAL PROFILE</h2>
+                <p class="profile-text">
+                    Software Engineering student with a solid technical foundation in development, support, and systems administration. I possess hands-on experience in resolving complex technical problems, teamwork, and effective client communication. I consider myself an intellectual, proactive, and analytical person with the ability to quickly understand new technologies and adapt to dynamic environments. I am seeking to apply my software development knowledge and results-oriented approach to challenging projects.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">WORK EXPERIENCE</h2>
+                
+                <div class="experience-item">
+                    <h3>Senior Technology Support</h3>
+                    <div class="job-meta">Kyndryl | Apr 2025 - Present</div>
+                    <ul class="job-description">
+                        <li>Manage Active Directory user accounts, performing password resets, account unlocks, and access provisioning for enterprise users across multiple departments</li>
+						<li>Administer Azure AD security configurations, including MFA setup, conditional access policies, and authentication method verification to ensure secure access to corporate systems</li>
+						<li>Troubleshoot and resolve Azure AD user policy violations, account lockouts, and sign-in issues to ensure uninterrupted access to critical business applications</li>
+						<li>Audit and manage user permissions and entitlements in Active Directory, verifying appropriate access levels to applications, shared resources, and sensitive organizational data</li>
+						<li>Diagnose and resolve domain connectivity issues on Windows laptops, including domain join failures, trust relationship errors, and Group Policy application problems</li>
+						<li>Resolve complex application issues including software crashes, launch failures, performance degradation, and compatibility problems on end-user devices</li>
+						<li>Troubleshoot remote desktop connection issues, VPN connectivity problems, and remote access authentication failures for remote and hybrid workers</li>
+						<li>Provide technical support for enterprise technology infrastructure including laptops, mobile devices, printers, and peripheral equipment</li>
+                    </ul>
+                </div>
+
+               <div class="experience-item">
+				<h3>Full-Stack Developer</h3>
+				<div class="job-meta">George Angulo Fitness | May 2025 - Aug 2025 (4 months)</div>
+				<ul class="job-description">
+					<li>Developed a comprehensive informational website for a major fitness chain, showcasing facilities, products, news, and services using React + Vite for optimal performance and modern development workflow</li>
+					<li>Implemented headless CMS architecture deployed on Netlify, enabling real-time content management and dynamic updates without requiring code deployments</li>
+					<li>Built reusable React components and integrated JavaScript functionality to create an interactive and engaging user experience across multiple content sections</li>
+					<li>Designed and implemented fully responsive layouts ensuring seamless user experience across desktop, tablet, and mobile devices</li>
+					<li>Connected front-end components to headless CMS API endpoints, managing data fetching, state management, and content rendering for facilities, products, and news sections</li>
+					<li>Collaborated in a team environment following agile methodologies to deliver the project within the 4-month timeline</li>
+					<li>Optimized application performance through code splitting, lazy loading, and Vite's build optimization features</li>
+				</ul>
+				</div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">EDUCATION</h2>
+                
+                <div class="education-item">
+                    <h3>Bachelor's Degree in Software Engineering</h3>
+                    <div class="job-meta">Universidad Latina de Costa Rica | 2023 - 2026</div>
+                    <p>Comprehensive training in software development, object-oriented programming, data structures, databases, and agile methodologies.</p>
+                </div>
+
+                <div class="education-item">
+                    <h3>Computer and Networking Technician (CCNA)</h3>
+                    <div class="job-meta">Colegio Técnico Profesional de Heredia | 2022</div>
+                    <p>Specialized technical training in computer networks, systems administration, and technical support.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">KEY COMPETENCIES</h2>
+                <ul class="job-description">
+                    <li>Effective communication and collaborative teamwork</li>
+                    <li>Proactivity and continuous learning capability</li>
+                    <li>Complex technical problem-solving</li>
+                    <li>Time management and goal achievement</li>
+                    <li>Adaptability to fast-paced environments</li>
+                    <li>Critical analysis and logical thinking</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
